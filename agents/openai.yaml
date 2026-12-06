@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Chief of Staff"
+  short_description: "Support energy, effective work, and healthy routines"
+  default_prompt: "Use $personal-chief-of-staff to suggest a practical next step for what matters to me today, then adjust it based on what I report."
